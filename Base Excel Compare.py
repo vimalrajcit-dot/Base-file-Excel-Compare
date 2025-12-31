@@ -14,8 +14,8 @@ st.set_page_config(
     layout="wide"
 )
 
-st.title("📊 R0 vs R1 Excel Comparison Tool")
-st.caption("Compare two Excel revisions using Tag as the key")
+st.title("📊 Vimal Raj Will Save US"Saving lives is the best skill a person can have"")
+st.caption("Saving lives is the best skill a person can have")
 
 # ======================
 # File Upload
