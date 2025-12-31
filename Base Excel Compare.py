@@ -14,7 +14,7 @@ st.set_page_config(
     layout="wide"
 )
 
-st.title("📊 Vimal Raj Will Save US"Saving lives is the best skill a person can have"")
+st.title("📊 Vimal Raj Will Save US")
 st.caption("Saving lives is the best skill a person can have")
 
 # ======================
